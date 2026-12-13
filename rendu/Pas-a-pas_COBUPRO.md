@@ -1,6 +1,6 @@
 # Examen COBUPRO : pas-à-pas pour refaire et défendre le fichier
 
-> Le sujet autorise l'IA « comme assistance » mais sanctionne un devoir « entièrement réalisé par celle-ci ». Ce guide sert à **refaire toi-même chaque manipulation dans Excel** et à pouvoir l'expliquer. Au minimum : ouvre le fichier dans Excel, vérifie que les TCD se sont actualisés, relis et reformule les réponses avec tes mots, puis **enregistre-le depuis Excel** sous le nom `Nom1_Prénom1&Nom2_Prénom2.xlsx`.
+> Le sujet autorise l'IA « comme assistance » mais sanctionne un devoir « entièrement réalisé par celle-ci ». **Reconstruis le classeur dans Excel en suivant les étapes 1 à 5 de ce guide.** Le fichier `COBUPRO_reference.xlsx` sert de **référence de contrôle** : comparer tes chiffres, tes formules et tes TCD aux siens. Reformule ensuite les réponses avec tes mots, puis enregistre ton propre fichier sous le nom `Nom1_Prénom1&Nom2_Prénom2.xlsx`. (Le fichier de référence a été généré par programme, ses propriétés le montrent.)
 
 ## 0. Ouvrir le fichier
 1. Ouvre le fichier dans Excel (Windows ou Mac, version 2016 ou plus récente). Les TCD sont recalculés automatiquement à l'ouverture.
@@ -67,7 +67,11 @@ Options appliquées aux TCD visibles, comme dans le cours (chap. 1, p. 27-38) : 
 
 **KPI** : 3 ellipses liées à des cellules (sélectionner l'ellipse, taper `=` dans la barre de formule, puis cliquer la cellule). Les cellules B9:D9 de Calculs intermédiaires contiennent `=LIREDONNEESTABCROISDYNAMIQUE("Chiffre d'affaires";$B$5)`, etc. Les KPI suivent donc les segments.
 
-**Graphiques croisés** : histogramme groupé CA + marge par mois (axe Année > Mois) ; barres Top 10 avec axe vertical en « catégories en ordre inverse » pour avoir le n°1 en haut, et étiquettes de données.
+**Tri** : dans TCD_Mensuel, trier Année et Mois en ordre croissant (sinon le graphique 1 suit l'ordre des données). Dans TCD_Commerciaux, trier Région et Nom commercial de A à Z.
+
+**Style** : *Création › Styles de tableau croisé dynamique* → un seul style, d'une seule couleur, sur tous les TCD (chap. 1).
+
+**Graphiques croisés** : histogramme groupé CA + marge par mois (axe Année > Mois) ; barres Top 10 avec axe vertical en « catégories en ordre inverse » pour avoir le n°1 en haut, et étiquettes de données. Sur chaque graphique : *Analyse du graphique croisé dynamique › Boutons de champ › Masquer tout*.
 
 ## 5. Piloter (reporting, 4 pts)
 Bandeau titre, sous-titre par bloc, KPI, segments à gauche, quadrillage masqué. Mise en forme conditionnelle du taux de réalisation : vert ≥ 100 %, orange 80-100 %, rouge < 80 %. Encadré « Messages clés ». Zone d'impression paysage sur une page.
